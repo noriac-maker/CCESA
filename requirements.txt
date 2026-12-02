@@ -1,0 +1,5 @@
+# Producción (Render/Docker): Excel y PDF de los reportes. El resto del sistema usa solo la biblioteca estándar de Python.
+openpyxl
+reportlab
+# Opcional: reconocimiento de voz en el servidor (por defecto se hace en el navegador del usuario)
+# faster-whisper

@@ -1,0 +1,3 @@
+-r requirements.txt
+pandas        # solo para regenerar la base semilla con cargar_datos.py
+pypdf         # solo para las pruebas: test_6h lee el texto del PDF generado
